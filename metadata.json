@@ -1,0 +1,5 @@
+{
+  "name": "KineVisu - Support Visuel Cabinet",
+  "description": "Outil visuel d'aide à la consultation pour kinésithérapeutes et ostéopathes. Interface tactile pour localisation, explication de pathologies et démonstration d'exercices.",
+  "requestFramePermissions": []
+}
